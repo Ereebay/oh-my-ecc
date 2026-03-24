@@ -1,0 +1,111 @@
+{
+  "languages": {
+    "rust": {
+      "files": ["Cargo.toml"],
+      "extensions": [".rs"]
+    },
+    "python": {
+      "files": ["pyproject.toml", "requirements.txt", "setup.py", "Pipfile"],
+      "extensions": [".py"]
+    },
+    "typescript": {
+      "files": ["tsconfig.json"],
+      "extensions": [".ts", ".tsx"]
+    },
+    "javascript": {
+      "files": ["package.json"],
+      "extensions": [".js", ".jsx"]
+    },
+    "golang": {
+      "files": ["go.mod"],
+      "extensions": [".go"]
+    },
+    "java": {
+      "files": ["pom.xml", "build.gradle"],
+      "extensions": [".java"]
+    },
+    "kotlin": {
+      "files": ["build.gradle.kts"],
+      "extensions": [".kt", ".kts"]
+    },
+    "swift": {
+      "files": ["Package.swift"],
+      "extensions": [".swift"]
+    },
+    "cpp": {
+      "files": ["CMakeLists.txt"],
+      "extensions": [".cpp", ".cc", ".h", ".hpp"]
+    },
+    "csharp": {
+      "files": ["*.csproj", "*.sln"],
+      "extensions": [".cs"]
+    },
+    "php": {
+      "files": ["composer.json"],
+      "extensions": [".php"]
+    },
+    "perl": {
+      "files": ["cpanfile", "Makefile.PL"],
+      "extensions": [".pl", ".pm"]
+    }
+  },
+  "frameworks": {
+    "nextjs": {
+      "detect": "package.json",
+      "key": "dependencies.next"
+    },
+    "react": {
+      "detect": "package.json",
+      "key": "dependencies.react"
+    },
+    "vue": {
+      "detect": "package.json",
+      "key": "dependencies.vue"
+    },
+    "nuxt": {
+      "detect": "package.json",
+      "key": "dependencies.nuxt"
+    },
+    "django": {
+      "detect": ["requirements.txt", "pyproject.toml"],
+      "pattern": "django"
+    },
+    "fastapi": {
+      "detect": ["requirements.txt", "pyproject.toml"],
+      "pattern": "fastapi"
+    },
+    "springboot": {
+      "detect": ["pom.xml", "build.gradle"],
+      "pattern": "spring-boot"
+    },
+    "laravel": {
+      "detect": "composer.json",
+      "key": "require.laravel/framework"
+    },
+    "ktor": {
+      "detect": "build.gradle.kts",
+      "pattern": "io.ktor"
+    },
+    "swiftui": {
+      "detect": "**/*.swift",
+      "pattern": "import SwiftUI"
+    }
+  },
+  "capabilities": {
+    "docker": {
+      "files": ["Dockerfile", "docker-compose.yml", "docker-compose.yaml"]
+    },
+    "ci-cd": {
+      "files": [".github/workflows", ".gitlab-ci.yml", "Jenkinsfile"]
+    },
+    "testing": {
+      "files": ["jest.config.*", "pytest.ini", "vitest.config.*"]
+    },
+    "database": {
+      "files": ["migrations/", "prisma/", "alembic.ini"]
+    },
+    "monorepo": {
+      "files": ["lerna.json", "nx.json", "pnpm-workspace.yaml", "turbo.json"]
+    }
+  }
+}

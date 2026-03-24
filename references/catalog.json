@@ -1,0 +1,4349 @@
+{
+  "version": 1,
+  "generatedAt": "2026-03-24T14:31:52.684784+00:00",
+  "eccPath": "/Users/eree/.oh-my-ecc/repos/everything-claude-code",
+  "resourceCount": 279,
+  "resources": [
+    {
+      "id": "rule:README",
+      "name": "README",
+      "type": "rule",
+      "localPath": "rules/README.md",
+      "description": "Rules are organized into a **common** layer plus **language-specific** directories:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "rule:common/agents",
+      "name": "agents",
+      "type": "rule",
+      "localPath": "rules/common/agents.md",
+      "description": "Located in `~/.claude/agents/`:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "rule:common/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/common/coding-style.md",
+      "description": "ALWAYS create new objects, NEVER mutate existing ones:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "rule:common/development-workflow",
+      "name": "development-workflow",
+      "type": "rule",
+      "localPath": "rules/common/development-workflow.md",
+      "description": "> This file extends [common/git-workflow.md](./git-workflow.md) with the full feature development process that happens before git operations.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "rule:common/git-workflow",
+      "name": "git-workflow",
+      "type": "rule",
+      "localPath": "rules/common/git-workflow.md",
+      "description": "```",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "rule:common/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/common/hooks.md",
+      "description": "- **PreToolUse**: Before tool execution (validation, parameter modification)",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "rule:common/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/common/patterns.md",
+      "description": "When implementing new functionality:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "rule:common/performance",
+      "name": "performance",
+      "type": "rule",
+      "localPath": "rules/common/performance.md",
+      "description": "**Haiku 4.5** (90% of Sonnet capability, 3x cost savings):",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "rule:common/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/common/security.md",
+      "description": "Before ANY commit:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "rule:common/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/common/testing.md",
+      "description": "Test Types (ALL required):",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:cpp/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/cpp/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with C++ specific content.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "cpp"
+      ]
+    },
+    {
+      "id": "rule:cpp/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/cpp/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with C++ specific content.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "rule:cpp/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/cpp/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with C++ specific content.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "rule:cpp/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/cpp/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with C++ specific content.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "cpp"
+      ]
+    },
+    {
+      "id": "rule:cpp/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/cpp/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with C++ specific content.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "cpp",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:csharp/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/csharp/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with C#-specific content.",
+      "languages": [
+        "csharp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "csharp"
+      ]
+    },
+    {
+      "id": "rule:csharp/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/csharp/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with C#-specific content.",
+      "languages": [
+        "csharp"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "csharp"
+      ]
+    },
+    {
+      "id": "rule:csharp/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/csharp/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with C#-specific content.",
+      "languages": [
+        "csharp"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "csharp"
+      ]
+    },
+    {
+      "id": "rule:csharp/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/csharp/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with C#-specific content.",
+      "languages": [
+        "csharp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "csharp"
+      ]
+    },
+    {
+      "id": "rule:csharp/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/csharp/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with C#-specific content.",
+      "languages": [
+        "csharp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "csharp",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:golang/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/golang/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Go specific content.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "golang",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "rule:golang/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/golang/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Go specific content.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "golang"
+      ]
+    },
+    {
+      "id": "rule:golang/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/golang/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Go specific content.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "golang"
+      ]
+    },
+    {
+      "id": "rule:golang/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/golang/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Go specific content.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "golang"
+      ]
+    },
+    {
+      "id": "rule:golang/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/golang/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Go specific content.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "golang",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:java/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/java/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Java-specific content.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "java",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "rule:java/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/java/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Java-specific content.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "java"
+      ]
+    },
+    {
+      "id": "rule:java/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/java/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Java-specific content.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "java"
+      ]
+    },
+    {
+      "id": "rule:java/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/java/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Java-specific content.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "java",
+        "security"
+      ]
+    },
+    {
+      "id": "rule:java/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/java/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Java-specific content.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "java",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:kotlin/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/kotlin/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Kotlin-specific content.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "rule:kotlin/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/kotlin/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Kotlin-specific content.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "kotlin"
+      ]
+    },
+    {
+      "id": "rule:kotlin/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/kotlin/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Kotlin and Android/KMP-specific content.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "kotlin"
+      ]
+    },
+    {
+      "id": "rule:kotlin/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/kotlin/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Kotlin and Android/KMP-specific content.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "rule:kotlin/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/kotlin/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Kotlin and Android/KMP-specific content.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "rule:perl/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/perl/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Perl-specific content.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "perl"
+      ]
+    },
+    {
+      "id": "rule:perl/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/perl/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Perl-specific content.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "perl"
+      ]
+    },
+    {
+      "id": "rule:perl/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/perl/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Perl-specific content.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "perl"
+      ]
+    },
+    {
+      "id": "rule:perl/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/perl/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Perl-specific content.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "perl"
+      ]
+    },
+    {
+      "id": "rule:perl/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/perl/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Perl-specific content.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "perl",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:php/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/php/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with PHP specific content.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "php"
+      ]
+    },
+    {
+      "id": "rule:php/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/php/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with PHP specific content.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "php"
+      ]
+    },
+    {
+      "id": "rule:php/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/php/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with PHP specific content.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "php"
+      ]
+    },
+    {
+      "id": "rule:php/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/php/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with PHP specific content.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "php"
+      ]
+    },
+    {
+      "id": "rule:php/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/php/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with PHP specific content.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "php",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:python/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/python/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Python specific content.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "python"
+      ]
+    },
+    {
+      "id": "rule:python/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/python/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Python specific content.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "rule:python/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/python/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Python specific content.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "rule:python/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/python/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Python specific content.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "python"
+      ]
+    },
+    {
+      "id": "rule:python/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/python/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Python specific content.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "python",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:rust/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/rust/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Rust-specific content.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "rust",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "rule:rust/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/rust/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Rust-specific content.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "rule:rust/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/rust/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Rust-specific content.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "rule:rust/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/rust/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Rust-specific content.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "rust"
+      ]
+    },
+    {
+      "id": "rule:rust/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/rust/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Rust-specific content.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "rust",
+        "testing"
+      ]
+    },
+    {
+      "id": "rule:swift/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/swift/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with Swift specific content.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "swift"
+      ]
+    },
+    {
+      "id": "rule:swift/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/swift/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with Swift specific content.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "swift"
+      ]
+    },
+    {
+      "id": "rule:swift/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/swift/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with Swift specific content.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "swift"
+      ]
+    },
+    {
+      "id": "rule:swift/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/swift/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with Swift specific content.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "swift"
+      ]
+    },
+    {
+      "id": "rule:swift/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/swift/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with Swift specific content.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing",
+        "swift"
+      ]
+    },
+    {
+      "id": "rule:typescript/coding-style",
+      "name": "coding-style",
+      "type": "rule",
+      "localPath": "rules/typescript/coding-style.md",
+      "description": "> This file extends [common/coding-style.md](../common/coding-style.md) with TypeScript/JavaScript specific content.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "javascript",
+        "coding-standards",
+        "typescript"
+      ]
+    },
+    {
+      "id": "rule:typescript/hooks",
+      "name": "hooks",
+      "type": "rule",
+      "localPath": "rules/typescript/hooks.md",
+      "description": "> This file extends [common/hooks.md](../common/hooks.md) with TypeScript/JavaScript specific content.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "javascript",
+        "typescript"
+      ]
+    },
+    {
+      "id": "rule:typescript/patterns",
+      "name": "patterns",
+      "type": "rule",
+      "localPath": "rules/typescript/patterns.md",
+      "description": "> This file extends [common/patterns.md](../common/patterns.md) with TypeScript/JavaScript specific content.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "javascript",
+        "typescript"
+      ]
+    },
+    {
+      "id": "rule:typescript/security",
+      "name": "security",
+      "type": "rule",
+      "localPath": "rules/typescript/security.md",
+      "description": "> This file extends [common/security.md](../common/security.md) with TypeScript/JavaScript specific content.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "javascript",
+        "typescript"
+      ]
+    },
+    {
+      "id": "rule:typescript/testing",
+      "name": "testing",
+      "type": "rule",
+      "localPath": "rules/typescript/testing.md",
+      "description": "> This file extends [common/testing.md](../common/testing.md) with TypeScript/JavaScript specific content.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:agent-eval",
+      "name": "agent-eval",
+      "type": "skill",
+      "localPath": "skills/agent-eval",
+      "description": "Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:agent-harness-construction",
+      "name": "agent-harness-construction",
+      "type": "skill",
+      "localPath": "skills/agent-harness-construction",
+      "description": "Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:agentic-engineering",
+      "name": "agentic-engineering",
+      "type": "skill",
+      "localPath": "skills/agentic-engineering",
+      "description": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:ai-first-engineering",
+      "name": "ai-first-engineering",
+      "type": "skill",
+      "localPath": "skills/ai-first-engineering",
+      "description": "Engineering operating model for teams where AI agents generate a large share of implementation output.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:ai-regression-testing",
+      "name": "ai-regression-testing",
+      "type": "skill",
+      "localPath": "skills/ai-regression-testing",
+      "description": "Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch AI blind spots where the same model writes and reviews code.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "database",
+        "ai",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "database",
+        "ai",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:android-clean-architecture",
+      "name": "android-clean-architecture",
+      "type": "skill",
+      "localPath": "skills/android-clean-architecture",
+      "description": "Clean Architecture patterns for Android and Kotlin Multiplatform projects \u2014 module structure, dependency rules, UseCases, Repositories, and data layer patterns.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:api-design",
+      "name": "api-design",
+      "type": "skill",
+      "localPath": "skills/api-design",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "skill:architecture-decision-records",
+      "name": "architecture-decision-records",
+      "type": "skill",
+      "localPath": "skills/architecture-decision-records",
+      "description": "Capture architectural decisions made during Claude Code sessions as structured ADRs. Auto-detects decision moments, records context, alternatives considered, and rationale. Maintains an ADR log so future developers understand why the codebase is shaped the way it is.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:article-writing",
+      "name": "article-writing",
+      "type": "skill",
+      "localPath": "skills/article-writing",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:autonomous-loops",
+      "name": "autonomous-loops",
+      "type": "skill",
+      "localPath": "skills/autonomous-loops",
+      "description": "Patterns and architectures for autonomous Claude Code loops \u2014 from simple sequential pipelines to RFC-driven multi-agent DAG systems.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:backend-patterns",
+      "name": "backend-patterns",
+      "type": "skill",
+      "localPath": "skills/backend-patterns",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [
+        "nextjs"
+      ],
+      "domains": [
+        "database",
+        "performance",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "nextjs",
+        "javascript",
+        "performance",
+        "database"
+      ]
+    },
+    {
+      "id": "skill:benchmark",
+      "name": "benchmark",
+      "type": "skill",
+      "localPath": "skills/benchmark",
+      "description": "- Before and after a PR to measure performance impact",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:blueprint",
+      "name": "blueprint",
+      "type": "skill",
+      "localPath": "skills/blueprint",
+      "description": ">-",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:browser-qa",
+      "name": "browser-qa",
+      "type": "skill",
+      "localPath": "skills/browser-qa",
+      "description": "- After deploying a feature to staging/preview",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:bun-runtime",
+      "name": "bun-runtime",
+      "type": "skill",
+      "localPath": "skills/bun-runtime",
+      "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "database"
+      ],
+      "tags": [
+        "database",
+        "javascript",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:canary-watch",
+      "name": "canary-watch",
+      "type": "skill",
+      "localPath": "skills/canary-watch",
+      "description": "- After deploying to production or staging",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:carrier-relationship-management",
+      "name": "carrier-relationship-management",
+      "type": "skill",
+      "localPath": "skills/carrier-relationship-management",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:claude-api",
+      "name": "claude-api",
+      "type": "skill",
+      "localPath": "skills/claude-api",
+      "description": "Anthropic Claude API patterns for Python and TypeScript. Covers Messages API, streaming, tool use, vision, extended thinking, batches, prompt caching, and Claude Agent SDK. Use when building applications with the Claude API or Anthropic SDKs.",
+      "languages": [
+        "python",
+        "typescript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "python",
+        "typescript",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:claude-devfleet",
+      "name": "claude-devfleet",
+      "type": "skill",
+      "localPath": "skills/claude-devfleet",
+      "description": "Orchestrate multi-agent coding tasks via Claude DevFleet \u2014 plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:click-path-audit",
+      "name": "click-path-audit",
+      "type": "skill",
+      "localPath": "skills/click-path-audit",
+      "description": "Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produce wrong final state, or leave the UI in an inconsistent state. Use when: systematic debugging found no bugs but users report broken buttons, or after any major refactor touching shared state stores.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:clickhouse-io",
+      "name": "clickhouse-io",
+      "type": "skill",
+      "localPath": "skills/clickhouse-io",
+      "description": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "database",
+        "performance"
+      ],
+      "tags": [
+        "database",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:codebase-onboarding",
+      "name": "codebase-onboarding",
+      "type": "skill",
+      "localPath": "skills/codebase-onboarding",
+      "description": "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md. Use when joining a new project or setting up Claude Code for the first time in a repo.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:coding-standards",
+      "name": "coding-standards",
+      "type": "skill",
+      "localPath": "skills/coding-standards",
+      "description": "Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [
+        "react"
+      ],
+      "domains": [],
+      "tags": [
+        "javascript",
+        "react",
+        "typescript"
+      ]
+    },
+    {
+      "id": "skill:compose-multiplatform-patterns",
+      "name": "compose-multiplatform-patterns",
+      "type": "skill",
+      "localPath": "skills/compose-multiplatform-patterns",
+      "description": "Compose Multiplatform and Jetpack Compose patterns for KMP projects \u2014 state management, navigation, theming, performance, and platform-specific UI.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:configure-ecc",
+      "name": "configure-ecc",
+      "type": "skill",
+      "localPath": "skills/configure-ecc",
+      "description": "Interactive installer for Everything Claude Code \u2014 guides users through selecting and installing skills and rules to user-level or project-level directories, verifies paths, and optionally optimizes installed files.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:content-engine",
+      "name": "content-engine",
+      "type": "skill",
+      "localPath": "skills/content-engine",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:content-hash-cache-pattern",
+      "name": "content-hash-cache-pattern",
+      "type": "skill",
+      "localPath": "skills/content-hash-cache-pattern",
+      "description": "Cache expensive file processing results using SHA-256 content hashes \u2014 path-independent, auto-invalidating, with service layer separation.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance",
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:context-budget",
+      "name": "context-budget",
+      "type": "skill",
+      "localPath": "skills/context-budget",
+      "description": "Audits Claude Code context window consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant components, and produces prioritized token-savings recommendations.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:continuous-agent-loop",
+      "name": "continuous-agent-loop",
+      "type": "skill",
+      "localPath": "skills/continuous-agent-loop",
+      "description": "Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:continuous-learning",
+      "name": "continuous-learning",
+      "type": "skill",
+      "localPath": "skills/continuous-learning",
+      "description": "Automatically extract reusable patterns from Claude Code sessions and save them as learned skills for future use.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:continuous-learning-v2",
+      "name": "continuous-learning-v2",
+      "type": "skill",
+      "localPath": "skills/continuous-learning-v2",
+      "description": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project contamination.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:cost-aware-llm-pipeline",
+      "name": "cost-aware-llm-pipeline",
+      "type": "skill",
+      "localPath": "skills/cost-aware-llm-pipeline",
+      "description": "Cost optimization patterns for LLM API usage \u2014 model routing by task complexity, budget tracking, retry logic, and prompt caching.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ci-cd",
+        "performance",
+        "ai",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "ai",
+        "ci-cd",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:cpp-coding-standards",
+      "name": "cpp-coding-standards",
+      "type": "skill",
+      "localPath": "skills/cpp-coding-standards",
+      "description": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "cpp"
+      ]
+    },
+    {
+      "id": "skill:cpp-testing",
+      "name": "cpp-testing",
+      "type": "skill",
+      "localPath": "skills/cpp-testing",
+      "description": "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "cpp",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:crosspost",
+      "name": "crosspost",
+      "type": "skill",
+      "localPath": "skills/crosspost",
+      "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:customs-trade-compliance",
+      "name": "customs-trade-compliance",
+      "type": "skill",
+      "localPath": "skills/customs-trade-compliance",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:data-scraper-agent",
+      "name": "data-scraper-agent",
+      "type": "skill",
+      "localPath": "skills/data-scraper-agent",
+      "description": "Build a fully automated AI-powered data collection agent for any public source \u2014 job boards, prices, news, GitHub, sports, anything. Scrapes on a schedule, enriches data with a free LLM (Gemini Flash), stores results in Notion/Sheets/Supabase, and learns from user feedback. Runs 100% free on GitHub Actions. Use when the user wants to monitor, collect, or track any public data automatically.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:database-migrations",
+      "name": "database-migrations",
+      "type": "skill",
+      "localPath": "skills/database-migrations",
+      "description": "Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments across PostgreSQL, MySQL, and common ORMs (Prisma, Drizzle, Kysely, Django, TypeORM, golang-migrate).",
+      "languages": [
+        "python",
+        "golang"
+      ],
+      "frameworks": [
+        "django"
+      ],
+      "domains": [
+        "database"
+      ],
+      "tags": [
+        "golang",
+        "python",
+        "database",
+        "django"
+      ]
+    },
+    {
+      "id": "skill:deep-research",
+      "name": "deep-research",
+      "type": "skill",
+      "localPath": "skills/deep-research",
+      "description": "Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough research on any topic with evidence and citations.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:deployment-patterns",
+      "name": "deployment-patterns",
+      "type": "skill",
+      "localPath": "skills/deployment-patterns",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ci-cd",
+        "docker"
+      ],
+      "tags": [
+        "ci-cd",
+        "docker"
+      ]
+    },
+    {
+      "id": "skill:design-system",
+      "name": "design-system",
+      "type": "skill",
+      "localPath": "skills/design-system",
+      "description": "- Starting a new project that needs a design system",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:django-patterns",
+      "name": "django-patterns",
+      "type": "skill",
+      "localPath": "skills/django-patterns",
+      "description": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [
+        "django"
+      ],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "api",
+        "django",
+        "python"
+      ]
+    },
+    {
+      "id": "skill:django-security",
+      "name": "django-security",
+      "type": "skill",
+      "localPath": "skills/django-security",
+      "description": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [
+        "django"
+      ],
+      "domains": [
+        "database",
+        "security"
+      ],
+      "tags": [
+        "security",
+        "django",
+        "python",
+        "database"
+      ]
+    },
+    {
+      "id": "skill:django-tdd",
+      "name": "django-tdd",
+      "type": "skill",
+      "localPath": "skills/django-tdd",
+      "description": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [
+        "django"
+      ],
+      "domains": [
+        "testing",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "django",
+        "python",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:django-verification",
+      "name": "django-verification",
+      "type": "skill",
+      "localPath": "skills/django-verification",
+      "description": "Verification loop for Django projects: migrations, linting, tests with coverage, security scans, and deployment readiness checks before release or PR.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [
+        "django"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "django",
+        "python"
+      ]
+    },
+    {
+      "id": "skill:dmux-workflows",
+      "name": "dmux-workflows",
+      "type": "skill",
+      "localPath": "skills/dmux-workflows",
+      "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:docker-patterns",
+      "name": "docker-patterns",
+      "type": "skill",
+      "localPath": "skills/docker-patterns",
+      "description": "Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "docker",
+        "security"
+      ],
+      "tags": [
+        "security",
+        "docker"
+      ]
+    },
+    {
+      "id": "skill:documentation-lookup",
+      "name": "documentation-lookup",
+      "type": "skill",
+      "localPath": "skills/documentation-lookup",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [
+        "react",
+        "nextjs"
+      ],
+      "domains": [
+        "database",
+        "documentation",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "nextjs",
+        "javascript",
+        "documentation",
+        "react",
+        "database"
+      ]
+    },
+    {
+      "id": "skill:e2e-testing",
+      "name": "e2e-testing",
+      "type": "skill",
+      "localPath": "skills/e2e-testing",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "ci-cd"
+      ],
+      "tags": [
+        "ci-cd",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:energy-procurement",
+      "name": "energy-procurement",
+      "type": "skill",
+      "localPath": "skills/energy-procurement",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:enterprise-agent-ops",
+      "name": "enterprise-agent-ops",
+      "type": "skill",
+      "localPath": "skills/enterprise-agent-ops",
+      "description": "Operate long-lived agent workloads with observability, security boundaries, and lifecycle management.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:eval-harness",
+      "name": "eval-harness",
+      "type": "skill",
+      "localPath": "skills/eval-harness",
+      "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:exa-search",
+      "name": "exa-search",
+      "type": "skill",
+      "localPath": "skills/exa-search",
+      "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:fal-ai-media",
+      "name": "fal-ai-media",
+      "type": "skill",
+      "localPath": "skills/fal-ai-media",
+      "description": "Unified media generation via fal.ai MCP \u2014 image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:flutter-dart-code-review",
+      "name": "flutter-dart-code-review",
+      "type": "skill",
+      "localPath": "skills/flutter-dart-code-review",
+      "description": "Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX, Signals), Dart idioms, performance, accessibility, security, and clean architecture.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "performance"
+      ],
+      "tags": [
+        "security",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:foundation-models-on-device",
+      "name": "foundation-models-on-device",
+      "type": "skill",
+      "localPath": "skills/foundation-models-on-device",
+      "description": "Apple FoundationModels framework for on-device LLM \u2014 text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai",
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:frontend-patterns",
+      "name": "frontend-patterns",
+      "type": "skill",
+      "localPath": "skills/frontend-patterns",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [
+        "react",
+        "nextjs"
+      ],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "react",
+        "nextjs",
+        "javascript",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:frontend-slides",
+      "name": "frontend-slides",
+      "type": "skill",
+      "localPath": "skills/frontend-slides",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:golang-patterns",
+      "name": "golang-patterns",
+      "type": "skill",
+      "localPath": "skills/golang-patterns",
+      "description": "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "golang",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "skill:golang-testing",
+      "name": "golang-testing",
+      "type": "skill",
+      "localPath": "skills/golang-testing",
+      "description": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "golang",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:inventory-demand-planning",
+      "name": "inventory-demand-planning",
+      "type": "skill",
+      "localPath": "skills/inventory-demand-planning",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:investor-materials",
+      "name": "investor-materials",
+      "type": "skill",
+      "localPath": "skills/investor-materials",
+      "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:investor-outreach",
+      "name": "investor-outreach",
+      "type": "skill",
+      "localPath": "skills/investor-outreach",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:iterative-retrieval",
+      "name": "iterative-retrieval",
+      "type": "skill",
+      "localPath": "skills/iterative-retrieval",
+      "description": "Pattern for progressively refining context retrieval to solve the subagent context problem",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "skill:java-coding-standards",
+      "name": "java-coding-standards",
+      "type": "skill",
+      "localPath": "skills/java-coding-standards",
+      "description": "Java coding standards for Spring Boot services: naming, immutability, Optional usage, streams, exceptions, generics, and project layout.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [],
+      "tags": [
+        "java",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:jpa-patterns",
+      "name": "jpa-patterns",
+      "type": "skill",
+      "localPath": "skills/jpa-patterns",
+      "description": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "java",
+        "performance",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:kotlin-coroutines-flows",
+      "name": "kotlin-coroutines-flows",
+      "type": "skill",
+      "localPath": "skills/kotlin-coroutines-flows",
+      "description": "Kotlin Coroutines and Flow patterns for Android and KMP \u2014 structured concurrency, Flow operators, StateFlow, error handling, and testing.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:kotlin-exposed-patterns",
+      "name": "kotlin-exposed-patterns",
+      "type": "skill",
+      "localPath": "skills/kotlin-exposed-patterns",
+      "description": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:kotlin-ktor-patterns",
+      "name": "kotlin-ktor-patterns",
+      "type": "skill",
+      "localPath": "skills/kotlin-ktor-patterns",
+      "description": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [
+        "ktor"
+      ],
+      "domains": [
+        "testing",
+        "security"
+      ],
+      "tags": [
+        "security",
+        "testing",
+        "ktor",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:kotlin-patterns",
+      "name": "kotlin-patterns",
+      "type": "skill",
+      "localPath": "skills/kotlin-patterns",
+      "description": "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL builders.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:kotlin-testing",
+      "name": "kotlin-testing",
+      "type": "skill",
+      "localPath": "skills/kotlin-testing",
+      "description": "Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "testing",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "skill:laravel-patterns",
+      "name": "laravel-patterns",
+      "type": "skill",
+      "localPath": "skills/laravel-patterns",
+      "description": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [
+        "laravel"
+      ],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "api",
+        "php",
+        "laravel"
+      ]
+    },
+    {
+      "id": "skill:laravel-security",
+      "name": "laravel-security",
+      "type": "skill",
+      "localPath": "skills/laravel-security",
+      "description": "Laravel security best practices for authn/authz, validation, CSRF, mass assignment, file uploads, secrets, rate limiting, and secure deployment.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [
+        "laravel"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "php",
+        "laravel"
+      ]
+    },
+    {
+      "id": "skill:laravel-tdd",
+      "name": "laravel-tdd",
+      "type": "skill",
+      "localPath": "skills/laravel-tdd",
+      "description": "Test-driven development for Laravel with PHPUnit and Pest, factories, database testing, fakes, and coverage targets.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [
+        "laravel"
+      ],
+      "domains": [
+        "testing",
+        "database"
+      ],
+      "tags": [
+        "database",
+        "testing",
+        "php",
+        "laravel"
+      ]
+    },
+    {
+      "id": "skill:laravel-verification",
+      "name": "laravel-verification",
+      "type": "skill",
+      "localPath": "skills/laravel-verification",
+      "description": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness.",
+      "languages": [
+        "php"
+      ],
+      "frameworks": [
+        "laravel"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "php",
+        "laravel"
+      ]
+    },
+    {
+      "id": "skill:liquid-glass-design",
+      "name": "liquid-glass-design",
+      "type": "skill",
+      "localPath": "skills/liquid-glass-design",
+      "description": "iOS 26 Liquid Glass design system \u2014 dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [
+        "swiftui"
+      ],
+      "domains": [],
+      "tags": [
+        "swiftui",
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:logistics-exception-management",
+      "name": "logistics-exception-management",
+      "type": "skill",
+      "localPath": "skills/logistics-exception-management",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:market-research",
+      "name": "market-research",
+      "type": "skill",
+      "localPath": "skills/market-research",
+      "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:mcp-server-patterns",
+      "name": "mcp-server-patterns",
+      "type": "skill",
+      "localPath": "skills/mcp-server-patterns",
+      "description": "Build MCP servers with Node/TypeScript SDK \u2014 tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "javascript",
+        "api",
+        "typescript"
+      ]
+    },
+    {
+      "id": "skill:nanoclaw-repl",
+      "name": "nanoclaw-repl",
+      "type": "skill",
+      "localPath": "skills/nanoclaw-repl",
+      "description": "Operate and extend NanoClaw v2, ECC's zero-dependency session-aware REPL built on claude -p.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:nextjs-turbopack",
+      "name": "nextjs-turbopack",
+      "type": "skill",
+      "localPath": "skills/nextjs-turbopack",
+      "description": "Next.js 16+ and Turbopack \u2014 incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [
+        "nextjs"
+      ],
+      "domains": [],
+      "tags": [
+        "nextjs",
+        "javascript"
+      ]
+    },
+    {
+      "id": "skill:nutrient-document-processing",
+      "name": "nutrient-document-processing",
+      "type": "skill",
+      "localPath": "skills/nutrient-document-processing",
+      "description": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and images.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "skill:nuxt4-patterns",
+      "name": "nuxt4-patterns",
+      "type": "skill",
+      "localPath": "skills/nuxt4-patterns",
+      "description": "Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData.",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [
+        "nuxt"
+      ],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "nuxt",
+        "javascript",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:perl-patterns",
+      "name": "perl-patterns",
+      "type": "skill",
+      "localPath": "skills/perl-patterns",
+      "description": "Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "perl"
+      ]
+    },
+    {
+      "id": "skill:perl-security",
+      "name": "perl-security",
+      "type": "skill",
+      "localPath": "skills/perl-security",
+      "description": "Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic security policies.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security",
+        "perl"
+      ]
+    },
+    {
+      "id": "skill:perl-testing",
+      "name": "perl-testing",
+      "type": "skill",
+      "localPath": "skills/perl-testing",
+      "description": "Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology.",
+      "languages": [
+        "perl"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "perl",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:plankton-code-quality",
+      "name": "plankton-code-quality",
+      "type": "skill",
+      "localPath": "skills/plankton-code-quality",
+      "description": "Write-time code quality enforcement using Plankton \u2014 auto-formatting, linting, and Claude-powered fixes on every file edit via hooks.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:postgres-patterns",
+      "name": "postgres-patterns",
+      "type": "skill",
+      "localPath": "skills/postgres-patterns",
+      "description": "PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "database",
+        "security",
+        "performance"
+      ],
+      "tags": [
+        "security",
+        "database",
+        "performance"
+      ]
+    },
+    {
+      "id": "skill:product-lens",
+      "name": "product-lens",
+      "type": "skill",
+      "localPath": "skills/product-lens",
+      "description": "- Before starting any feature \u2014 validate the \"why\"",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:production-scheduling",
+      "name": "production-scheduling",
+      "type": "skill",
+      "localPath": "skills/production-scheduling",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:project-guidelines-example",
+      "name": "project-guidelines-example",
+      "type": "skill",
+      "localPath": "skills/project-guidelines-example",
+      "description": "Example project-specific skill template based on a real production application.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:prompt-optimizer",
+      "name": "prompt-optimizer",
+      "type": "skill",
+      "localPath": "skills/prompt-optimizer",
+      "description": ">-",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:python-patterns",
+      "name": "python-patterns",
+      "type": "skill",
+      "localPath": "skills/python-patterns",
+      "description": "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "skill:python-testing",
+      "name": "python-testing",
+      "type": "skill",
+      "localPath": "skills/python-testing",
+      "description": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "python",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:pytorch-patterns",
+      "name": "pytorch-patterns",
+      "type": "skill",
+      "localPath": "skills/pytorch-patterns",
+      "description": "PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:quality-nonconformance",
+      "name": "quality-nonconformance",
+      "type": "skill",
+      "localPath": "skills/quality-nonconformance",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:ralphinho-rfc-pipeline",
+      "name": "ralphinho-rfc-pipeline",
+      "type": "skill",
+      "localPath": "skills/ralphinho-rfc-pipeline",
+      "description": "RFC-driven multi-agent DAG execution pattern with quality gates, merge queues, and work unit orchestration.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ci-cd",
+        "coding-standards",
+        "ai"
+      ],
+      "tags": [
+        "ci-cd",
+        "ai",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "skill:regex-vs-llm-structured-text",
+      "name": "regex-vs-llm-structured-text",
+      "type": "skill",
+      "localPath": "skills/regex-vs-llm-structured-text",
+      "description": "Decision framework for choosing between regex and LLM when parsing structured text \u2014 start with regex, add LLM only for low-confidence edge cases.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:returns-reverse-logistics",
+      "name": "returns-reverse-logistics",
+      "type": "skill",
+      "localPath": "skills/returns-reverse-logistics",
+      "description": ">",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:rules-distill",
+      "name": "rules-distill",
+      "type": "skill",
+      "localPath": "skills/rules-distill",
+      "description": "Scan skills to extract cross-cutting principles and distill them into rules \u2014 append, revise, or create new rule files",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:rust-patterns",
+      "name": "rust-patterns",
+      "type": "skill",
+      "localPath": "skills/rust-patterns",
+      "description": "Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "rust",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "skill:rust-testing",
+      "name": "rust-testing",
+      "type": "skill",
+      "localPath": "skills/rust-testing",
+      "description": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD methodology.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "rust",
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:safety-guard",
+      "name": "safety-guard",
+      "type": "skill",
+      "localPath": "skills/safety-guard",
+      "description": "- When working on production systems",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:santa-method",
+      "name": "santa-method",
+      "type": "skill",
+      "localPath": "skills/santa-method",
+      "description": "Multi-agent adversarial verification with convergence loop. Two independent review agents must both pass before output ships.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:search-first",
+      "name": "search-first",
+      "type": "skill",
+      "localPath": "skills/search-first",
+      "description": "Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:security-review",
+      "name": "security-review",
+      "type": "skill",
+      "localPath": "skills/security-review",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "api"
+      ],
+      "tags": [
+        "security",
+        "api"
+      ]
+    },
+    {
+      "id": "skill:security-scan",
+      "name": "security-scan",
+      "type": "skill",
+      "localPath": "skills/security-scan",
+      "description": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield. Checks CLAUDE.md, settings.json, MCP servers, hooks, and agent definitions.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:skill-comply",
+      "name": "skill-comply",
+      "type": "skill",
+      "localPath": "skills/skill-comply",
+      "description": "Visualize whether skills, rules, and agent definitions are actually followed \u2014 auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies behavioral sequences, and reports compliance rates with full tool call timelines",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:skill-stocktake",
+      "name": "skill-stocktake",
+      "type": "skill",
+      "localPath": "skills/skill-stocktake",
+      "description": "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:springboot-patterns",
+      "name": "springboot-patterns",
+      "type": "skill",
+      "localPath": "skills/springboot-patterns",
+      "description": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "api"
+      ],
+      "tags": [
+        "java",
+        "api",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:springboot-security",
+      "name": "springboot-security",
+      "type": "skill",
+      "localPath": "skills/springboot-security",
+      "description": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "java",
+        "security",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:springboot-tdd",
+      "name": "springboot-tdd",
+      "type": "skill",
+      "localPath": "skills/springboot-tdd",
+      "description": "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "java",
+        "testing",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:springboot-verification",
+      "name": "springboot-verification",
+      "type": "skill",
+      "localPath": "skills/springboot-verification",
+      "description": "Verification loop for Spring Boot projects: build, static analysis, tests with coverage, security scans, and diff review before release or PR.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "java",
+        "security",
+        "springboot"
+      ]
+    },
+    {
+      "id": "skill:strategic-compact",
+      "name": "strategic-compact",
+      "type": "skill",
+      "localPath": "skills/strategic-compact",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:swift-actor-persistence",
+      "name": "swift-actor-persistence",
+      "type": "skill",
+      "localPath": "skills/swift-actor-persistence",
+      "description": "Thread-safe data persistence in Swift using actors \u2014 in-memory cache with file-backed storage, eliminating data races by design.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance",
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:swift-concurrency-6-2",
+      "name": "swift-concurrency-6-2",
+      "type": "skill",
+      "localPath": "skills/swift-concurrency-6-2",
+      "description": "Swift 6.2 Approachable Concurrency \u2014 single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:swift-protocol-di-testing",
+      "name": "swift-protocol-di-testing",
+      "type": "skill",
+      "localPath": "skills/swift-protocol-di-testing",
+      "description": "Protocol-based dependency injection for testable Swift code \u2014 mock file system, network, and external APIs using focused protocols and Swift Testing.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing",
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:swiftui-patterns",
+      "name": "swiftui-patterns",
+      "type": "skill",
+      "localPath": "skills/swiftui-patterns",
+      "description": "SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices.",
+      "languages": [
+        "swift"
+      ],
+      "frameworks": [
+        "swiftui"
+      ],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "swiftui",
+        "performance",
+        "swift"
+      ]
+    },
+    {
+      "id": "skill:tdd-workflow",
+      "name": "tdd-workflow",
+      "type": "skill",
+      "localPath": "skills/tdd-workflow",
+      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "skill:team-builder",
+      "name": "team-builder",
+      "type": "skill",
+      "localPath": "skills/team-builder",
+      "description": "Interactive agent picker for composing and dispatching parallel teams",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:verification-loop",
+      "name": "verification-loop",
+      "type": "skill",
+      "localPath": "skills/verification-loop",
+      "description": "A comprehensive verification system for Claude Code sessions.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:video-editing",
+      "name": "video-editing",
+      "type": "skill",
+      "localPath": "skills/video-editing",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ci-cd",
+        "ai"
+      ],
+      "tags": [
+        "ci-cd",
+        "ai"
+      ]
+    },
+    {
+      "id": "skill:videodb",
+      "name": "videodb",
+      "type": "skill",
+      "localPath": "skills/videodb",
+      "description": "See, Understand, Act on video and audio. See- ingest from local files, URLs, RTSP/live feeds, or live record desktop; return realtime context and playable stream links. Understand- extract frames, build visual/semantic/temporal indexes, and search moments with timestamps and auto-clips. Act- transcode and normalize (codec, fps, resolution, aspect ratio), perform timeline edits (subtitles, text/image overlays, branding, audio overlays, dubbing, translation), generate media assets (image, audio, video), and create real time alerts for events from live streams or desktop capture.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "skill:visa-doc-translate",
+      "name": "visa-doc-translate",
+      "type": "skill",
+      "localPath": "skills/visa-doc-translate",
+      "description": "Translate visa application documents (images) to English and create a bilingual PDF with original and translation",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "skill:x-api",
+      "name": "x-api",
+      "type": "skill",
+      "localPath": "skills/x-api",
+      "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "api"
+      ],
+      "tags": [
+        "security",
+        "api"
+      ]
+    },
+    {
+      "id": "agent:architect",
+      "name": "architect",
+      "type": "agent",
+      "localPath": "agents/architect.md",
+      "description": "Software architecture specialist for system design, scalability, and technical decision-making. Use PROACTIVELY when planning new features, refactoring large systems, or making architectural decisions.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "agent:build-error-resolver",
+      "name": "build-error-resolver",
+      "type": "agent",
+      "localPath": "agents/build-error-resolver.md",
+      "description": "Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with minimal diffs, no architectural edits. Focuses on getting the build green quickly.",
+      "languages": [
+        "typescript"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "typescript"
+      ]
+    },
+    {
+      "id": "agent:chief-of-staff",
+      "name": "chief-of-staff",
+      "type": "agent",
+      "localPath": "agents/chief-of-staff.md",
+      "description": "Personal communication chief of staff that triages email, Slack, LINE, and Messenger. Classifies messages into 4 tiers (skip/info_only/meeting_info/action_required), generates draft replies, and enforces post-send follow-through via hooks. Use when managing multi-channel communication workflows.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "agent:code-reviewer",
+      "name": "code-reviewer",
+      "type": "agent",
+      "localPath": "agents/code-reviewer.md",
+      "description": "Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifying code. MUST BE USED for all code changes.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "agent:cpp-build-resolver",
+      "name": "cpp-build-resolver",
+      "type": "agent",
+      "localPath": "agents/cpp-build-resolver.md",
+      "description": "C++ build, CMake, and compilation error resolution specialist. Fixes build errors, linker issues, and template errors with minimal changes. Use when C++ builds fail.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "agent:cpp-reviewer",
+      "name": "cpp-reviewer",
+      "type": "agent",
+      "localPath": "agents/cpp-reviewer.md",
+      "description": "Expert C++ code reviewer specializing in memory safety, modern C++ idioms, concurrency, and performance. Use for all C++ code changes. MUST BE USED for C++ projects.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance",
+        "cpp"
+      ]
+    },
+    {
+      "id": "agent:database-reviewer",
+      "name": "database-reviewer",
+      "type": "agent",
+      "localPath": "agents/database-reviewer.md",
+      "description": "PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when writing SQL, creating migrations, designing schemas, or troubleshooting database performance. Incorporates Supabase best practices.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "database",
+        "security",
+        "performance"
+      ],
+      "tags": [
+        "security",
+        "database",
+        "performance"
+      ]
+    },
+    {
+      "id": "agent:doc-updater",
+      "name": "doc-updater",
+      "type": "agent",
+      "localPath": "agents/doc-updater.md",
+      "description": "Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Runs /update-codemaps and /update-docs, generates docs/CODEMAPS/*, updates READMEs and guides.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "agent:docs-lookup",
+      "name": "docs-lookup",
+      "type": "agent",
+      "localPath": "agents/docs-lookup.md",
+      "description": "When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentation and return answers with examples. Invoke for docs/API/setup questions.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation",
+        "api"
+      ],
+      "tags": [
+        "api",
+        "documentation"
+      ]
+    },
+    {
+      "id": "agent:e2e-runner",
+      "name": "e2e-runner",
+      "type": "agent",
+      "localPath": "agents/e2e-runner.md",
+      "description": "End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, and running E2E tests. Manages test journeys, quarantines flaky tests, uploads artifacts (screenshots, videos, traces), and ensures critical user flows work.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing",
+        "ai"
+      ],
+      "tags": [
+        "ai",
+        "testing"
+      ]
+    },
+    {
+      "id": "agent:flutter-reviewer",
+      "name": "flutter-reviewer",
+      "type": "agent",
+      "localPath": "agents/flutter-reviewer.md",
+      "description": "Flutter and Dart code reviewer. Reviews Flutter code for widget best practices, state management patterns, Dart idioms, performance pitfalls, accessibility, and clean architecture violations. Library-agnostic \u2014 works with any state management solution and tooling.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "agent:go-build-resolver",
+      "name": "go-build-resolver",
+      "type": "agent",
+      "localPath": "agents/go-build-resolver.md",
+      "description": "Go build, vet, and compilation error resolution specialist. Fixes build errors, go vet issues, and linter warnings with minimal changes. Use when Go builds fail.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "golang"
+      ]
+    },
+    {
+      "id": "agent:go-reviewer",
+      "name": "go-reviewer",
+      "type": "agent",
+      "localPath": "agents/go-reviewer.md",
+      "description": "Expert Go code reviewer specializing in idiomatic Go, concurrency patterns, error handling, and performance. Use for all Go code changes. MUST BE USED for Go projects.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "performance",
+        "coding-standards"
+      ],
+      "tags": [
+        "golang",
+        "performance",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "agent:harness-optimizer",
+      "name": "harness-optimizer",
+      "type": "agent",
+      "localPath": "agents/harness-optimizer.md",
+      "description": "Analyze and improve the local agent harness configuration for reliability, cost, and throughput.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "agent:java-build-resolver",
+      "name": "java-build-resolver",
+      "type": "agent",
+      "localPath": "agents/java-build-resolver.md",
+      "description": "Java/Maven/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Java compiler errors, and Maven/Gradle issues with minimal changes. Use when Java or Spring Boot builds fail.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [],
+      "tags": [
+        "java",
+        "springboot"
+      ]
+    },
+    {
+      "id": "agent:java-reviewer",
+      "name": "java-reviewer",
+      "type": "agent",
+      "localPath": "agents/java-reviewer.md",
+      "description": "Expert Java and Spring Boot code reviewer specializing in layered architecture, JPA patterns, security, and concurrency. Use for all Java code changes. MUST BE USED for Spring Boot projects.",
+      "languages": [
+        "java"
+      ],
+      "frameworks": [
+        "springboot"
+      ],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "java",
+        "security",
+        "springboot"
+      ]
+    },
+    {
+      "id": "agent:kotlin-build-resolver",
+      "name": "kotlin-build-resolver",
+      "type": "agent",
+      "localPath": "agents/kotlin-build-resolver.md",
+      "description": "Kotlin/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Kotlin compiler errors, and Gradle issues with minimal changes. Use when Kotlin builds fail.",
+      "languages": [
+        "java",
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "java",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "agent:kotlin-reviewer",
+      "name": "kotlin-reviewer",
+      "type": "agent",
+      "localPath": "agents/kotlin-reviewer.md",
+      "description": "Kotlin and Android/KMP code reviewer. Reviews Kotlin code for idiomatic patterns, coroutine safety, Compose best practices, clean architecture violations, and common Android pitfalls.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "agent:loop-operator",
+      "name": "loop-operator",
+      "type": "agent",
+      "localPath": "agents/loop-operator.md",
+      "description": "Operate autonomous agent loops, monitor progress, and intervene safely when loops stall.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "agent:planner",
+      "name": "planner",
+      "type": "agent",
+      "localPath": "agents/planner.md",
+      "description": "Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural changes, or complex refactoring. Automatically activated for planning tasks.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "agent:python-reviewer",
+      "name": "python-reviewer",
+      "type": "agent",
+      "localPath": "agents/python-reviewer.md",
+      "description": "Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python code changes. MUST BE USED for Python projects.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "performance"
+      ],
+      "tags": [
+        "security",
+        "python",
+        "performance"
+      ]
+    },
+    {
+      "id": "agent:pytorch-build-resolver",
+      "name": "pytorch-build-resolver",
+      "type": "agent",
+      "localPath": "agents/pytorch-build-resolver.md",
+      "description": "PyTorch runtime, CUDA, and training error resolution specialist. Fixes tensor shape mismatches, device errors, gradient issues, DataLoader problems, and mixed precision failures with minimal changes. Use when PyTorch training or inference crashes.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "agent:refactor-cleaner",
+      "name": "refactor-cleaner",
+      "type": "agent",
+      "localPath": "agents/refactor-cleaner.md",
+      "description": "Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (knip, depcheck, ts-prune) to identify dead code and safely removes it.",
+      "languages": [
+        "typescript"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "typescript"
+      ]
+    },
+    {
+      "id": "agent:rust-build-resolver",
+      "name": "rust-build-resolver",
+      "type": "agent",
+      "localPath": "agents/rust-build-resolver.md",
+      "description": "Rust build, compilation, and dependency error resolution specialist. Fixes cargo build errors, borrow checker issues, and Cargo.toml problems with minimal changes. Use when Rust builds fail.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "agent:rust-reviewer",
+      "name": "rust-reviewer",
+      "type": "agent",
+      "localPath": "agents/rust-reviewer.md",
+      "description": "Expert Rust code reviewer specializing in ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Use for all Rust code changes. MUST BE USED for Rust projects.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "rust",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "agent:security-reviewer",
+      "name": "security-reviewer",
+      "type": "agent",
+      "localPath": "agents/security-reviewer.md",
+      "description": "Security vulnerability detection and remediation specialist. Use PROACTIVELY after writing code that handles user input, authentication, API endpoints, or sensitive data. Flags secrets, SSRF, injection, unsafe crypto, and OWASP Top 10 vulnerabilities.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "api"
+      ],
+      "tags": [
+        "security",
+        "api"
+      ]
+    },
+    {
+      "id": "agent:tdd-guide",
+      "name": "tdd-guide",
+      "type": "agent",
+      "localPath": "agents/tdd-guide.md",
+      "description": "Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refactoring code. Ensures 80%+ test coverage.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "agent:typescript-reviewer",
+      "name": "typescript-reviewer",
+      "type": "agent",
+      "localPath": "agents/typescript-reviewer.md",
+      "description": "Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idiomatic patterns. Use for all TypeScript and JavaScript code changes. MUST BE USED for TypeScript/JavaScript projects.",
+      "languages": [
+        "typescript",
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "coding-standards"
+      ],
+      "tags": [
+        "security",
+        "javascript",
+        "coding-standards",
+        "typescript"
+      ]
+    },
+    {
+      "id": "command:aside",
+      "name": "aside",
+      "type": "command",
+      "localPath": "commands/aside.md",
+      "description": "Answer a quick side question without interrupting or losing context from the current task. Resume work automatically after answering.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:build-fix",
+      "name": "build-fix",
+      "type": "command",
+      "localPath": "commands/build-fix.md",
+      "description": "Incrementally fix build and type errors with minimal, safe changes.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:checkpoint",
+      "name": "checkpoint",
+      "type": "command",
+      "localPath": "commands/checkpoint.md",
+      "description": "Create or verify a checkpoint in your workflow.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:claw",
+      "name": "claw",
+      "type": "command",
+      "localPath": "commands/claw.md",
+      "description": "Start NanoClaw v2 \u2014 ECC's persistent, zero-dependency REPL with model routing, skill hot-load, branching, compaction, export, and metrics.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:code-review",
+      "name": "code-review",
+      "type": "command",
+      "localPath": "commands/code-review.md",
+      "description": "Comprehensive security and quality review of uncommitted changes:",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "security"
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "command:context-budget",
+      "name": "context-budget",
+      "type": "command",
+      "localPath": "commands/context-budget.md",
+      "description": "Analyze context window usage across agents, skills, MCP servers, and rules to find optimization opportunities. Helps reduce token overhead and avoid performance warnings.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "performance"
+      ],
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "command:cpp-build",
+      "name": "cpp-build",
+      "type": "command",
+      "localPath": "commands/cpp-build.md",
+      "description": "Fix C++ build errors, CMake issues, and linker problems incrementally. Invokes the cpp-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai",
+        "cpp"
+      ]
+    },
+    {
+      "id": "command:cpp-review",
+      "name": "cpp-review",
+      "type": "command",
+      "localPath": "commands/cpp-review.md",
+      "description": "Comprehensive C++ code review for memory safety, modern C++ idioms, concurrency, and security. Invokes the cpp-reviewer agent.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "ai",
+        "cpp"
+      ]
+    },
+    {
+      "id": "command:cpp-test",
+      "name": "cpp-test",
+      "type": "command",
+      "localPath": "commands/cpp-test.md",
+      "description": "Enforce TDD workflow for C++. Write GoogleTest tests first, then implement. Verify coverage with gcov/lcov.",
+      "languages": [
+        "cpp"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "cpp",
+        "testing"
+      ]
+    },
+    {
+      "id": "command:devfleet",
+      "name": "devfleet",
+      "type": "command",
+      "localPath": "commands/devfleet.md",
+      "description": "Orchestrate parallel Claude Code agents via Claude DevFleet \u2014 plan projects from natural language, dispatch agents in isolated worktrees, monitor progress, and read structured reports.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:docs",
+      "name": "docs",
+      "type": "command",
+      "localPath": "commands/docs.md",
+      "description": "Look up current documentation for a library or topic via Context7.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "command:e2e",
+      "name": "e2e",
+      "type": "command",
+      "localPath": "commands/e2e.md",
+      "description": "Generate and run end-to-end tests with Playwright. Creates test journeys, runs tests, captures screenshots/videos/traces, and uploads artifacts.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "command:eval",
+      "name": "eval",
+      "type": "command",
+      "localPath": "commands/eval.md",
+      "description": "Manage eval-driven development workflow.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:evolve",
+      "name": "evolve",
+      "type": "command",
+      "localPath": "commands/evolve.md",
+      "description": "Analyze instincts and suggest or generate evolved structures",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:go-build",
+      "name": "go-build",
+      "type": "command",
+      "localPath": "commands/go-build.md",
+      "description": "Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "golang",
+        "ai"
+      ]
+    },
+    {
+      "id": "command:go-review",
+      "name": "go-review",
+      "type": "command",
+      "localPath": "commands/go-review.md",
+      "description": "Comprehensive Go code review for idiomatic patterns, concurrency safety, error handling, and security. Invokes the go-reviewer agent.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "coding-standards",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "golang",
+        "ai",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "command:go-test",
+      "name": "go-test",
+      "type": "command",
+      "localPath": "commands/go-test.md",
+      "description": "Enforce TDD workflow for Go. Write table-driven tests first, then implement. Verify 80%+ coverage with go test -cover.",
+      "languages": [
+        "golang"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "golang",
+        "testing"
+      ]
+    },
+    {
+      "id": "command:gradle-build",
+      "name": "gradle-build",
+      "type": "command",
+      "localPath": "commands/gradle-build.md",
+      "description": "Fix Gradle build errors for Android and KMP projects",
+      "languages": [
+        "java",
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "java",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "command:harness-audit",
+      "name": "harness-audit",
+      "type": "command",
+      "localPath": "commands/harness-audit.md",
+      "description": "Run a deterministic repository harness audit and return a prioritized scorecard.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:instinct-export",
+      "name": "instinct-export",
+      "type": "command",
+      "localPath": "commands/instinct-export.md",
+      "description": "Export instincts from project/global scope to a file",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:instinct-import",
+      "name": "instinct-import",
+      "type": "command",
+      "localPath": "commands/instinct-import.md",
+      "description": "Import instincts from file or URL into project/global scope",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:instinct-status",
+      "name": "instinct-status",
+      "type": "command",
+      "localPath": "commands/instinct-status.md",
+      "description": "Show learned instincts (project + global) with confidence",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:kotlin-build",
+      "name": "kotlin-build",
+      "type": "command",
+      "localPath": "commands/kotlin-build.md",
+      "description": "Fix Kotlin/Gradle build errors, compiler warnings, and dependency issues incrementally. Invokes the kotlin-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "java",
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "java",
+        "ai",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "command:kotlin-review",
+      "name": "kotlin-review",
+      "type": "command",
+      "localPath": "commands/kotlin-review.md",
+      "description": "Comprehensive Kotlin code review for idiomatic patterns, null safety, coroutine safety, and security. Invokes the kotlin-reviewer agent.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "coding-standards",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "coding-standards",
+        "ai",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "command:kotlin-test",
+      "name": "kotlin-test",
+      "type": "command",
+      "localPath": "commands/kotlin-test.md",
+      "description": "Enforce TDD workflow for Kotlin. Write Kotest tests first, then implement. Verify 80%+ coverage with Kover.",
+      "languages": [
+        "kotlin"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing",
+        "kotlin"
+      ]
+    },
+    {
+      "id": "command:learn-eval",
+      "name": "learn-eval",
+      "type": "command",
+      "localPath": "commands/learn-eval.md",
+      "description": "Extract reusable patterns from the session, self-evaluate quality before saving, and determine the right save location (Global vs Project).",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:learn",
+      "name": "learn",
+      "type": "command",
+      "localPath": "commands/learn.md",
+      "description": "Analyze the current session and extract any patterns worth saving as skills.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:loop-start",
+      "name": "loop-start",
+      "type": "command",
+      "localPath": "commands/loop-start.md",
+      "description": "Start a managed autonomous loop pattern with safety defaults.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "coding-standards"
+      ],
+      "tags": [
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "command:loop-status",
+      "name": "loop-status",
+      "type": "command",
+      "localPath": "commands/loop-status.md",
+      "description": "Inspect active loop state, progress, and failure signals.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:model-route",
+      "name": "model-route",
+      "type": "command",
+      "localPath": "commands/model-route.md",
+      "description": "Recommend the best model tier for the current task by complexity and budget.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:multi-backend",
+      "name": "multi-backend",
+      "type": "command",
+      "localPath": "commands/multi-backend.md",
+      "description": "Backend-focused workflow (Research \u2192 Ideation \u2192 Plan \u2192 Execute \u2192 Optimize \u2192 Review), Codex-led.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:multi-execute",
+      "name": "multi-execute",
+      "type": "command",
+      "localPath": "commands/multi-execute.md",
+      "description": "Multi-model collaborative execution - Get prototype from plan \u2192 Claude refactors and implements \u2192 Multi-model audit and delivery.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:multi-frontend",
+      "name": "multi-frontend",
+      "type": "command",
+      "localPath": "commands/multi-frontend.md",
+      "description": "Frontend-focused workflow (Research \u2192 Ideation \u2192 Plan \u2192 Execute \u2192 Optimize \u2192 Review), Gemini-led.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:multi-plan",
+      "name": "multi-plan",
+      "type": "command",
+      "localPath": "commands/multi-plan.md",
+      "description": "Multi-model collaborative planning - Context retrieval + Dual-model analysis \u2192 Generate step-by-step implementation plan.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:multi-workflow",
+      "name": "multi-workflow",
+      "type": "command",
+      "localPath": "commands/multi-workflow.md",
+      "description": "Multi-model collaborative development workflow (Research \u2192 Ideation \u2192 Plan \u2192 Execute \u2192 Optimize \u2192 Review), with intelligent routing: Frontend \u2192 Gemini, Backend \u2192 Codex.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:orchestrate",
+      "name": "orchestrate",
+      "type": "command",
+      "localPath": "commands/orchestrate.md",
+      "description": "Sequential and tmux/worktree orchestration guidance for multi-agent workflows.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "command:plan",
+      "name": "plan",
+      "type": "command",
+      "localPath": "commands/plan.md",
+      "description": "Restate requirements, assess risks, and create step-by-step implementation plan. WAIT for user CONFIRM before touching any code.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:pm2",
+      "name": "pm2",
+      "type": "command",
+      "localPath": "commands/pm2.md",
+      "description": "Auto-analyze project and generate PM2 service commands.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:projects",
+      "name": "projects",
+      "type": "command",
+      "localPath": "commands/projects.md",
+      "description": "List known projects and their instinct statistics",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:promote",
+      "name": "promote",
+      "type": "command",
+      "localPath": "commands/promote.md",
+      "description": "Promote project-scoped instincts to global scope",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:prompt-optimize",
+      "name": "prompt-optimize",
+      "type": "command",
+      "localPath": "commands/prompt-optimize.md",
+      "description": "Analyze a draft prompt and output an optimized, ECC-enriched version ready to paste and run. Does NOT execute the task \u2014 outputs advisory analysis only.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "command:prune",
+      "name": "prune",
+      "type": "command",
+      "localPath": "commands/prune.md",
+      "description": "Delete pending instincts older than 30 days that were never promoted",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:python-review",
+      "name": "python-review",
+      "type": "command",
+      "localPath": "commands/python-review.md",
+      "description": "Comprehensive Python code review for PEP 8 compliance, type hints, security, and Pythonic idioms. Invokes the python-reviewer agent.",
+      "languages": [
+        "python"
+      ],
+      "frameworks": [],
+      "domains": [
+        "security",
+        "ai"
+      ],
+      "tags": [
+        "security",
+        "python",
+        "ai"
+      ]
+    },
+    {
+      "id": "command:quality-gate",
+      "name": "quality-gate",
+      "type": "command",
+      "localPath": "commands/quality-gate.md",
+      "description": "Run the ECC quality pipeline on demand for a file or project scope.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "ci-cd"
+      ],
+      "tags": [
+        "ci-cd"
+      ]
+    },
+    {
+      "id": "command:refactor-clean",
+      "name": "refactor-clean",
+      "type": "command",
+      "localPath": "commands/refactor-clean.md",
+      "description": "Safely identify and remove dead code with test verification at every step.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "command:resume-session",
+      "name": "resume-session",
+      "type": "command",
+      "localPath": "commands/resume-session.md",
+      "description": "Load the most recent session file from ~/.claude/sessions/ and resume work with full context from where the last session ended.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:rules-distill",
+      "name": "rules-distill",
+      "type": "command",
+      "localPath": "commands/rules-distill.md",
+      "description": "Scan skills to extract cross-cutting principles and distill them into rules",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:rust-build",
+      "name": "rust-build",
+      "type": "command",
+      "localPath": "commands/rust-build.md",
+      "description": "Fix Rust build errors, borrow checker issues, and dependency problems incrementally. Invokes the rust-build-resolver agent for minimal, surgical fixes.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "ai"
+      ],
+      "tags": [
+        "rust",
+        "ai"
+      ]
+    },
+    {
+      "id": "command:rust-review",
+      "name": "rust-review",
+      "type": "command",
+      "localPath": "commands/rust-review.md",
+      "description": "Comprehensive Rust code review for ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Invokes the rust-reviewer agent.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "coding-standards",
+        "ai"
+      ],
+      "tags": [
+        "rust",
+        "ai",
+        "coding-standards"
+      ]
+    },
+    {
+      "id": "command:rust-test",
+      "name": "rust-test",
+      "type": "command",
+      "localPath": "commands/rust-test.md",
+      "description": "Enforce TDD workflow for Rust. Write tests first, then implement. Verify 80%+ coverage with cargo-llvm-cov.",
+      "languages": [
+        "rust"
+      ],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "rust",
+        "testing"
+      ]
+    },
+    {
+      "id": "command:save-session",
+      "name": "save-session",
+      "type": "command",
+      "localPath": "commands/save-session.md",
+      "description": "Save current session state to a dated file in ~/.claude/sessions/ so work can be resumed in a future session with full context.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:sessions",
+      "name": "sessions",
+      "type": "command",
+      "localPath": "commands/sessions.md",
+      "description": "Manage Claude Code session history, aliases, and session metadata.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:setup-pm",
+      "name": "setup-pm",
+      "type": "command",
+      "localPath": "commands/setup-pm.md",
+      "description": "Configure your preferred package manager (npm/pnpm/yarn/bun)",
+      "languages": [
+        "javascript"
+      ],
+      "frameworks": [],
+      "domains": [],
+      "tags": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "command:skill-create",
+      "name": "skill-create",
+      "type": "command",
+      "localPath": "commands/skill-create.md",
+      "description": "Analyze local git history to extract coding patterns and generate SKILL.md files. Local version of the Skill Creator GitHub App.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:skill-health",
+      "name": "skill-health",
+      "type": "command",
+      "localPath": "commands/skill-health.md",
+      "description": "Show skill portfolio health dashboard with charts and analytics",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "command:tdd",
+      "name": "tdd",
+      "type": "command",
+      "localPath": "commands/tdd.md",
+      "description": "Enforce test-driven development workflow. Scaffold interfaces, generate tests FIRST, then implement minimal code to pass. Ensure 80%+ coverage.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "command:test-coverage",
+      "name": "test-coverage",
+      "type": "command",
+      "localPath": "commands/test-coverage.md",
+      "description": "Analyze test coverage, identify gaps, and generate missing tests to reach 80%+ coverage.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "testing"
+      ],
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "command:update-codemaps",
+      "name": "update-codemaps",
+      "type": "command",
+      "localPath": "commands/update-codemaps.md",
+      "description": "Analyze the codebase structure and generate token-lean architecture documentation.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "command:update-docs",
+      "name": "update-docs",
+      "type": "command",
+      "localPath": "commands/update-docs.md",
+      "description": "Sync documentation with the codebase, generating from source-of-truth files.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "command:verify",
+      "name": "verify",
+      "type": "command",
+      "localPath": "commands/verify.md",
+      "description": "Run comprehensive verification on current codebase state.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [],
+      "tags": []
+    },
+    {
+      "id": "hook:README",
+      "name": "README",
+      "type": "hook",
+      "localPath": "hooks/README.md",
+      "description": "Hooks are event-driven automations that fire before or after Claude Code tool executions. They enforce code quality, catch mistakes early, and automate repetitive checks.",
+      "languages": [],
+      "frameworks": [],
+      "domains": [
+        "documentation"
+      ],
+      "tags": [
+        "documentation"
+      ]
+    }
+  ]
+}
