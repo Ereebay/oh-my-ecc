@@ -6,107 +6,48 @@ A Claude Code skill that automatically detects your project's tech stack and rec
 
 ## Installation
 
-### 1. Clone this repository
+**Option A: Plugin marketplace (recommended)**
 
-```bash
-git clone https://github.com/anthropics/oh-my-ecc.git
+```
+/plugin marketplace add user/oh-my-ecc
 ```
 
-### 2. Install the skill
-
-Choose one of the following installation targets:
-
-**Project-level** (only available in a specific project):
+**Option B: Manual install (user-level)**
 
 ```bash
-cp -r oh-my-ecc /path/to/your/project/.claude/skills/oh-my-ecc
+git clone https://github.com/user/oh-my-ecc.git /tmp/oh-my-ecc
+cp -r /tmp/oh-my-ecc/skills/oh-my-ecc ~/.claude/skills/
 ```
 
-**User-level** (available globally for all projects):
+**Option C: Project-level only**
 
 ```bash
-cp -r oh-my-ecc ~/.claude/skills/oh-my-ecc
+git clone https://github.com/user/oh-my-ecc.git /tmp/oh-my-ecc
+cp -r /tmp/oh-my-ecc/skills/oh-my-ecc /path/to/project/.claude/skills/
 ```
 
-### 3. First run
-
-On first use, oh-my-ecc will automatically:
-
-1. Clone the ECC repository to `~/.oh-my-ecc/repos/everything-claude-code/`
-2. Scan the repo and generate a resource catalog (279+ resources)
-
-No manual setup needed — just run the skill.
+Then use `/oh-my-ecc` in Claude Code.
 
 ## Usage
 
-In any project directory, use one of the following commands in Claude Code:
-
-### Auto mode (default)
-
-```
-/oh-my-ecc
-```
-
-Detects your project's tech stack automatically and recommends matching resources.
-
-### Interactive mode
-
-```
-/oh-my-ecc interactive
-```
-
-Step-by-step questionnaire for new projects or when you want guided setup.
-
-### Profile mode
-
-```
-/oh-my-ecc profile <name>
-```
-
-Apply a preset configuration. Available profiles:
-
-| Profile | Description |
+| Command | Description |
 |---------|-------------|
-| `rust-systems` | Rust systems programming |
-| `typescript-webapp` | TypeScript web app (React/Next.js) |
-| `python-django` | Python Django |
-| `python-fastapi` | Python FastAPI |
-| `kotlin-backend` | Kotlin backend (Ktor) |
-| `java-springboot` | Java Spring Boot |
-| `swift-ios` | Swift iOS/macOS (SwiftUI) |
-| `agentic-ai` | AI agent development |
+| `/oh-my-ecc` | Auto-detect tech stack and recommend resources |
+| `/oh-my-ecc interactive` | Guided setup via Q&A |
+| `/oh-my-ecc profile <name>` | Apply a preset profile |
+| `/oh-my-ecc browse [filter]` | Browse the full catalog |
 
-### Browse mode
+### Available Profiles
 
-```
-/oh-my-ecc browse [filter]
-```
+`rust-systems` · `typescript-webapp` · `python-django` · `python-fastapi` · `kotlin-backend` · `java-springboot` · `swift-ios` · `agentic-ai`
 
-Browse or search the full resource catalog.
-
-## How it works
+## How It Works
 
 ```
-Detect project tech stack (languages, frameworks, capabilities)
-        ↓
-Match against 279+ resources from ECC catalog
-        ↓
-Present recommendations grouped by type
-        ↓
-User confirms selection + install target
-        ↓
-Copy resources from local ECC clone to target directory
+Detect tech stack → Match 279+ ECC resources → Present recommendations → Install to target
 ```
 
-## Install targets
-
-When installing resources, you can choose where they go:
-
-| Target | Path | Scope |
-|--------|------|-------|
-| `project` | `.claude/` in your project | Current project only |
-| `user` | `~/.claude/` | All projects |
-| `cc-switch` | `~/.cc-switch/` | Managed via cc-switch |
+Install targets: **project** (`.claude/`), **user** (`~/.claude/`), or **cc-switch** (`~/.cc-switch/`)
 
 ## Requirements
 
@@ -114,21 +55,6 @@ When installing resources, you can choose where they go:
 - Git
 - Claude Code
 
-## Project structure
-
-```
-oh-my-ecc/
-├── SKILL.md                          # Skill entry point
-├── references/
-│   ├── catalog.json                  # Auto-generated resource catalog
-│   ├── detection-rules.json          # Tech stack detection rules
-│   └── profiles.json                 # Preset configuration profiles
-└── scripts/
-    ├── detect_project.py             # Project tech stack detection
-    ├── generate_catalog.py           # Catalog generator (scans ECC repo)
-    └── install_resources.py          # Resource installer
-```
-
 ## License
 
-MIT
+[MIT](LICENSE)

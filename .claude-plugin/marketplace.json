@@ -1,0 +1,18 @@
+{
+  "name": "oh-my-ecc",
+  "metadata": {
+    "description": "Detect project tech stack and install matching Claude Code resources from the ECC ecosystem",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "oh-my-ecc",
+      "description": "Auto-detect project tech stack, recommend and install skills, rules, hooks, agents, commands from Everything Claude Code",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/oh-my-ecc"
+      ]
+    }
+  ]
+}
